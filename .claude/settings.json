@@ -66,9 +66,6 @@
       "Bash(uv sync:*)",
       "Edit(//Users/jonathan.k.wolski/workspace/**)",
       "Bash(claude:*)",
-      "Bash(aws configure:*)",
-      "Bash(aws sso:*)",
-      "Bash(aws sso login:*)",
       "Bash(echo:*)",
       "Bash(env)",
       "Bash(cargo build:*)",
@@ -92,9 +89,17 @@
       "Bash(cargo run:*)"
     ]
   },
-  "model": "us.anthropic.claude-opus-4-6-v1",
+  "model": "sonnet",
+  "statusLine": {
+    "type": "command",
+    "command": "bash $HOME/.claude/statusline-command.sh"
+  },
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true,
-    "gopls-lsp@claude-plugins-official": true
+    "gopls-lsp@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "clangd-lsp@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true,
+    "context7@claude-plugins-official": true
   }
 }

@@ -1,3 +1,5 @@
+Ask me clarifying questions one at a time until you're 95% confident carrying out this task
+
 # Coding Style
 
 - Prefer functional style, even in languages that fight it
@@ -24,7 +26,8 @@
 
 - Use `uv` instead of `pip`.
 - Use `uvx` instead of `pipx`. Don't install something _just_ to run it.
-- Use Pydantic for parsing loosely structured data into types - especially at system boundaries (database, request entities, response entities)
+- When writing code, use Pydantic for parsing loosely structured data into types - especially at system boundaries (database, request entities, response entities)
+- When using shell tools, do **NOT** invoke python just to read JSON. Use `jq` already allow-listed for this purpose.
 
 # Git and GitLab
 
