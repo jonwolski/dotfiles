@@ -6,3 +6,4 @@ bin recurse
 git skip
 .config recurse
 .claude recurse
+.agents recurse
