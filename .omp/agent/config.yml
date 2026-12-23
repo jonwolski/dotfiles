@@ -1,0 +1,69 @@
+symbolPreset: unicode
+composer:
+  shape: claude
+theme:
+  dark: titanium
+setupVersion: 3
+defaultThinkingLevel: high
+modelRoles:
+  plan: anthropic/claude-opus-5-5:high
+  slow: anthropic/claude-opus-5-5:xhigh
+  advisor: anthropic/claude-opus-5-5:xhigh
+  smol: turnstile/glm-5.3:high
+  task: turnstile/glm-5.3:high
+  tiny: turnstile/glm-5.3-flash
+  commit: turnstile/glm-5.3-flash
+  cheap: turnstile/glm-5.3:high
+  mid: turnstile/glm-5.3:high
+  top: anthropic/claude-opus-5-5:high
+  default: anthropic/claude-opus-5-5:high
+  dictation: local/fluid-speech-pro
+  speech: local/phonon-31m
+task:
+  agentModelOverrides:
+    task: "@cheap"
+    sonic: turnstile/glm-5.3-flash
+    scout: "@cheap"
+    reviewer: "@mid"
+    security-reviewer: "@mid"
+retry:
+  fallbackChains:
+    turnstile/*: []
+modelPresets:
+  design:
+    defaultThinkingLevel: high
+    modelRoles:
+      default: anthropic/claude-opus-5-5:high
+      plan: anthropic/claude-opus-5-5:high
+      slow: anthropic/claude-opus-5-5:xhigh
+      advisor: anthropic/claude-opus-5-5:xhigh
+      smol: turnstile/glm-5.3:high
+      task: turnstile/glm-5.3:high
+      tiny: turnstile/glm-5.3-flash
+      commit: turnstile/glm-5.3-flash
+      cheap: turnstile/glm-5.3:high
+      mid: anthropic/claude-sonnet-5-5:high
+      top: anthropic/claude-opus-5-5:high
+  build:
+    defaultThinkingLevel: high
+    modelRoles:
+      default: anthropic/claude-sonnet-5-5:high
+      plan: anthropic/claude-opus-5-5:high
+      slow: anthropic/claude-opus-5-5:xhigh
+      advisor: anthropic/claude-opus-5-5:xhigh
+      smol: turnstile/glm-5.3:high
+      task: turnstile/glm-5.3:high
+      tiny: turnstile/glm-5.3-flash
+      commit: turnstile/glm-5.3-flash
+      cheap: turnstile/glm-5.3:high
+      mid: anthropic/claude-sonnet-5-5:high
+      top: anthropic/claude-opus-5-5:high
+dev:
+  autoqaConsent: granted
+stt:
+  enabled: true
+update:
+  auto: true
+contextFiles:
+  extra:
+    - MY-STANDARDS.md

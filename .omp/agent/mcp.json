@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/can1357/oh-my-pi/main/packages/coding-agent/src/config/mcp-schema.json",
+  "mcpServers": {
+    "miro": {
+      "type": "http",
+      "url": "https://mcp.miro.com/",
+      "auth": {
+        "type": "oauth",
+        "credentialId": "mcp_oauth:profile:default:https://mcp.miro.com/",
+        "tokenUrl": "https://mcp.miro.com/token",
+        "resource": "https://mcp.miro.com/",
+        "clientId": "41e4deb0-41e4-4ebd-a9f7-520ccbaa2be9"
+      }
+    }
+  }
+}

@@ -7,3 +7,6 @@ git skip
 .config recurse
 .claude recurse
 .agents recurse
+.omp recurse
+.omp/agent/config.yml chmod 0600
+.omp/agent/mcp.json chmod 0600
